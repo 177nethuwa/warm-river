@@ -7,6 +7,7 @@ export type AssetKey =
   | "car"
   | "cart"
   | "claudeCode"
+  | "close"
   | "coffeeDev"
   | "contactMe"
   | "crown"
@@ -19,6 +20,8 @@ export type AssetKey =
   | "heart"
   | "lightPurpleStar"
   | "mail"
+  | "maximize"
+  | "minimize"
   | "pin"
   | "cardVariation"
   | "pinkArrow"
@@ -45,6 +48,7 @@ const assetFiles: Record<AssetKey, string> = {
   car: "car@2x.webp",
   cart: "cart@2x.webp",
   claudeCode: "claude_code@2x.webp",
+  close: "close@2x.webp",
   coffeeDev: "cofee_dev@2x.webp",
   contactMe: "contact_me@2x.webp",
   crown: "crown@2x.webp",
@@ -57,6 +61,8 @@ const assetFiles: Record<AssetKey, string> = {
   heart: "heart@2x.webp",
   lightPurpleStar: "light_purple_star@2x.webp",
   mail: "mail@2x.webp",
+  maximize: "maximize@2x.webp",
+  minimize: "minimize@2x.webp",
   pin: "pin@2x.webp",
   cardVariation: "card_variation@2x-1.webp",
   pinkArrow: "pink_arrow@2x.webp",
