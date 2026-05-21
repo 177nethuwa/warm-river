@@ -33,6 +33,7 @@ export type AssetKey =
   | "discord"
   | "telegram"
   | "viewQuests"
+  | "xodoLogo"
   | "yellowStar";
 
 const assetFiles: Record<AssetKey, string> = {
@@ -70,6 +71,7 @@ const assetFiles: Record<AssetKey, string> = {
   discord: "discord@2x.webp",
   telegram: "telegram@2x.webp",
   viewQuests: "view_quests@2x.webp",
+  xodoLogo: "xodo_logo@2x.webp",
   yellowStar: "yellow_star@2x.webp",
 };
 

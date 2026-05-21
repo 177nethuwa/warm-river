@@ -278,6 +278,30 @@ export default function Home() {
             className="h-auto max-h-8 w-full max-w-[805px] object-contain object-center md:object-left"
           />
         </div>
+
+        <footer className="mb-8 mt-6 flex flex-col items-center justify-between gap-4 border-t-[4px] border-black pt-5 md:flex-row">
+          <a
+            href="https://xodo.ro"
+            target="_blank"
+            rel="noreferrer"
+            className="flex items-center gap-4 rounded-[6px] border-[3px] border-black bg-white/55 px-4 py-3 shadow-sketch-sm transition-transform hover:-rotate-1 hover:translate-y-[-2px]"
+          >
+            <DoodleImage
+              asset="xodoLogo"
+              alt="XODO"
+              width={180}
+              height={72}
+              useNextImage
+              className="h-auto w-32 object-contain sm:w-40"
+            />
+            <span className="max-w-[18rem] font-marker text-xl leading-none">
+              Built while shipping XODO chaos
+            </span>
+          </a>
+          <p className="text-center font-marker text-lg leading-none">
+            PAUN.UK / full-stack sketchbook / 2026
+          </p>
+        </footer>
       </div>
     </main>
   );
