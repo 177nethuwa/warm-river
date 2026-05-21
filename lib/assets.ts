@@ -35,62 +35,49 @@ export type AssetKey =
   | "viewQuests"
   | "yellowStar";
 
-const normalAssets: Record<AssetKey, string> = {
-  "100": "_100.png",
-  avatar: "avatar.png",
-  barcode: "barcode.png",
-  blackStar: "black_star.png",
-  brokenHeart: "broken_heart.png",
-  car: "car.png",
-  cart: "cart.png",
-  claudeCode: "claude_code.png",
-  coffeeDev: "cofee_dev.png",
-  contactMe: "contact_me.png",
-  crown: "crown.png",
-  darkPurpleStar: "dark_purple_star.png",
-  dyno: "dyno.png",
-  fish: "fish.png",
-  ghost: "ghost.png",
-  github: "github.png",
-  globe: "globe.png",
-  heart: "heart.png",
-  lightPurpleStar: "light_purple_star.png",
-  mail: "mail.png",
-  pin: "pin.png",
-  cardVariation: "card_variation.png",
-  pinkArrow: "pink_arrow.png",
-  pinkDash: "pink_dash.png",
-  purpleDash: "purple_dash.png",
-  redStar: "red_star.png",
-  scotchTape: "scotch_tape.png",
-  skull: "skull.png",
-  smiley: "smiley.png",
-  summonCv: "summon_cv.png",
-  dmMe: "dm_me.png",
-  discord: "discord.png",
-  telegram: "telegram.png",
-  viewQuests: "view_quests.png",
-  yellowStar: "yellow_star.png",
+const assetFiles: Record<AssetKey, string> = {
+  "100": "_100@2x.webp",
+  avatar: "avatar@2x.webp",
+  barcode: "barcode@2x.webp",
+  blackStar: "black_star@2x.webp",
+  brokenHeart: "broken_heart@2x.webp",
+  car: "car@2x.webp",
+  cart: "cart@2x.webp",
+  claudeCode: "claude_code@2x.webp",
+  coffeeDev: "cofee_dev@2x.webp",
+  contactMe: "contact_me@2x.webp",
+  crown: "crown@2x.webp",
+  darkPurpleStar: "dark_purple_star@2x.webp",
+  dyno: "dyno@2x.webp",
+  fish: "fish@2x.webp",
+  ghost: "ghost@2x.webp",
+  github: "github@2x.webp",
+  globe: "globe@2x.webp",
+  heart: "heart@2x.webp",
+  lightPurpleStar: "light_purple_star@2x.webp",
+  mail: "mail@2x.webp",
+  pin: "pin@2x.webp",
+  cardVariation: "card_variation@2x-1.webp",
+  pinkArrow: "pink_arrow@2x.webp",
+  pinkDash: "pink_dash@2x.webp",
+  purpleDash: "purple_dash@2x.webp",
+  redStar: "red_star@2x.webp",
+  scotchTape: "scotch_tape@2x.webp",
+  skull: "skull@2x.webp",
+  smiley: "smiley@2x.webp",
+  summonCv: "summon_cv@2x.webp",
+  dmMe: "dm_me@2x.webp",
+  discord: "discord@2x.webp",
+  telegram: "telegram@2x.webp",
+  viewQuests: "view_quests@2x.webp",
+  yellowStar: "yellow_star@2x.webp",
 };
-
-const selectedOverrides: Partial<Record<AssetKey, string>> = {
-  cardVariation: "card_variation@2x-1.png",
-};
-
-const available2x = new Set<AssetKey>(Object.keys(normalAssets) as AssetKey[]);
 
 export const assets = Object.fromEntries(
-  Object.entries(normalAssets).map(([key, filename]) => {
-    const assetKey = key as AssetKey;
-    const selected = selectedOverrides[assetKey] ?? (available2x.has(assetKey)
-      ? filename.replace(".png", "@2x.png")
-      : filename);
-
-    return [assetKey, `/assets/${selected}`];
-  }),
+  Object.entries(assetFiles).map(([key, filename]) => [key, `/assets/${filename}`]),
 ) as Record<AssetKey, string>;
 
 export const assetAudit = {
-  found: normalAssets,
+  found: assetFiles,
   selected: assets,
 };

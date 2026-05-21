@@ -28,7 +28,7 @@ body {
     radial-gradient(circle at 44px 62px, rgba(255, 255, 255, 0.35) 0 1px, transparent 1.6px),
     linear-gradient(90deg, rgba(0, 0, 0, 0.02) 1px, transparent 1px),
     linear-gradient(0deg, rgba(255, 255, 255, 0.16) 1px, transparent 1px),
-    url("/assets/pattern_paper.png"),
+    url("/assets/pattern_paper.webp"),
     var(--paper);
   background-repeat: repeat;
   background-size: auto, 68px 68px, 86px 86px, 19px 19px, 23px 23px, 520px 520px, auto;
