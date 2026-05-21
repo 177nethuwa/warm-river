@@ -92,7 +92,10 @@ export default function Home() {
           </aside>
         </div>
 
-        <section className="my-8 flex flex-wrap gap-4" aria-label="Primary actions">
+        <section
+          className="my-8 flex flex-wrap justify-center gap-4 md:justify-start"
+          aria-label="Primary actions"
+        >
           <a href="#quests" className="image-button rotate-[-1deg]">
             <DoodleImage
               asset="viewQuests"
@@ -266,13 +269,13 @@ export default function Home() {
           </SketchCard>
         </section>
 
-        <div className="mb-4 flex flex-wrap gap-5">
+        <div className="mb-4 flex flex-wrap justify-center gap-5 md:justify-start">
           <DoodleImage
             asset="barcode"
             alt=""
             width={805}
             height={28}
-            className="h-auto max-h-8 min-w-72 flex-1 object-contain object-left"
+            className="h-auto max-h-8 w-full max-w-[805px] object-contain object-center md:object-left"
           />
         </div>
       </div>

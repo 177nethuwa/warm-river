@@ -3,7 +3,7 @@ import { DraggableSticker } from "@/components/DraggableSticker";
 import { SketchCard } from "@/components/SketchCard";
 
 const fields = [
-  ["NAME", 'Stefan "Big Papi" Paun'],
+  ["NAME", 'Stefan "trencito" Paun'],
   ["CLASS", "Developer Legendary"],
   ["LOCATION", "The Internet"],
   ["STATUS", "Building weird stuff"],
@@ -57,14 +57,6 @@ export function HeroIDCard() {
             useNextImage
             rotate={-1}
             className="h-auto w-full"
-          />
-          <DoodleImage
-            asset="100"
-            alt=""
-            width={62}
-            height={44}
-            rotate={-12}
-            className="absolute left-2 top-2"
           />
         </div>
 
